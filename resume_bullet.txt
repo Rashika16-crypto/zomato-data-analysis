@@ -1,0 +1,4 @@
+Zomato Data Analysis (GitHub: github.com/Rashika16-crypto/zomato-data-analysis)
+- Performed exploratory data analysis on Zomato restaurant dataset using Python (Pandas, Matplotlib, Seaborn).
+- Cleaned and transformed data to analyze ratings, cuisines, and cost distributions; generated visual insights for decision-making.
+- Created reproducible Jupyter Notebook and script; documented findings and included visualization outputs for easy sharing.
